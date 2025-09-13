@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<script>
+  Table
+</script>
+<table>
+  <caption>
+    Status of the Gym members 2021
+  </caption>
+  <thead>
+    <tr>
+      <th scope="col" rowspan="2">Name</th>
+      <th scope="col" rowspan="2">ID</th>
+      <th scope="col" rowspan="2">Membership Dates</th>
+      <th scope="col" rowspan="2">Balance</th>
+    </tr>
+    <tr>
+      <th scope="row"> Joined</th>
+      <th scope="row">Canceled</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Margaret</td>
+      <td>123</td>
+      <td><time datetime="2011-01-03">Jan 3,2011</time></td>
+      <td>n/a</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th scope="row">Edvard</td>
+      <td>456</td>
+      <td><time datetime="2010-06-03">June 3,2011</time></td>
+      <td>
+        <time="">April 8,2017
+      </td>
+      <td>37.00</td>
+    </tr>
+    <tr>
+      <th scope="row">Raja</td>
+      <td>678</td>
+      <td><time datetime="2012-07-03">July 23,2012</time></td>
+      <td>n/a</td>
+      <td>15.00</td>
+    </tr>
+  <tbody>
+  <tfoot>
+    <th scope="row" colspan="4">Total Balance</th>
+    <td>52</td>
+  </tfoot>
+</table>
+
+</html>
+
+<!-- 
+/*
+1. rowspan="2"
+
+rowspan tells the cell to span across multiple rows vertically.
+
+Example: if a header should cover both Row 1 and Row 2, instead of repeating it, we use rowspan="2".
+
+👉 In your case:
+
+<th rowspan="2">Name</th>
+
+
+means that the “Name” header cell will stretch downwards and cover two rows of the table header/body.
+
+🔹 2. scope="col"
+
+The scope attribute helps screen readers (accessibility) understand what cells a header applies to.
+
+Values can be:
+
+col → The header applies to the whole column.
+
+row → The header applies to the whole row.
+
+colgroup → Applies to a group of columns.
+
+rowgroup → Applies to a group of rows.
+
+👉 In your case:
+
+<th scope="col">Name</th>
+*/ -->
